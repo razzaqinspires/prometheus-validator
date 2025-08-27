@@ -1,0 +1,17 @@
+{
+  "name": "prometheus-validator",
+  "version": "1.0.0",
+  "description": "A minimal, fast, and extensible data validation library built for a new era of intelligence.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "validator",
+    "validation",
+    "data-validation",
+    "javascript"
+  ],
+  "author": "Arifi Razzaq",
+  "license": "MIT"
+}
